@@ -11,5 +11,54 @@
 		
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>About</title>
+				<link>http://localhost:1313/about/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/about/</guid>
+				<description>&lt;p&gt;I am a theoretical physicist working on neutrino physics and quantum computing.&lt;/p&gt;&#xA;&lt;p&gt;Alongside my scientific research, I maintain an active practice in theatre, cinema, and visual culture. My work explores how ideas move across disciplines, bringing together physics, performance, and artistic inquiry.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Contact</title>
+				<link>http://localhost:1313/contact/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/contact/</guid>
+				<description>&lt;p&gt;Thank you for visiting my website.&lt;/p&gt;&#xA;&lt;p&gt;I welcome enquiries regarding research collaborations, academic positions, invited talks, workshops, theatre projects, and interdisciplinary initiatives at the intersection of science, arts, and the humanities.&lt;/p&gt;&#xA;&lt;h2 id=&#34;email&#34;&gt;Email&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;mailto:ushak.rahaman@cern.ch&#34;&gt;ushak.rahaman@cern.ch&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;research-profiles&#34;&gt;Research Profiles&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;ORCID: &lt;a href=&#34;https://orcid.org/0000-0003-0419-2970&#34;&gt;https://orcid.org/0000-0003-0419-2970&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Google Scholar: &lt;a href=&#34;https://scholar.google.com/citations?hl=en&amp;amp;user=S6LIcPwAAAAJ&#34;&gt;https://scholar.google.com/citations?hl=en&amp;amp;user=S6LIcPwAAAAJ&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;INSPIRE-HEP: &lt;a href=&#34;https://inspirehep.net/authors/1272290&#34;&gt;https://inspirehep.net/authors/1272290&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;professional-profiles&#34;&gt;Professional Profiles&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;GitHub: &lt;a href=&#34;https://github.com/Ushakrhmn&#34;&gt;https://github.com/Ushakrhmn&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;LinkedIn: &lt;a href=&#34;https://www.linkedin.com/in/ushak-rahaman-3774b7299&#34;&gt;www.linkedin.com/in/ushak-rahaman-3774b7299&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;I am always interested in conversations that bring together physics, computation, theatre, cinema, and visual culture. If you think our interests overlap, I would be delighted to hear from you.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Curriculum Vitae</title>
+				<link>http://localhost:1313/cv/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/cv/</guid>
+				<description>&lt;h1 id=&#34;complete-cv&#34;&gt;Complete CV&lt;/h1&gt;&#xA;&lt;p&gt;📄 &lt;strong&gt;&lt;a href=&#34;http://localhost:1313/files/CV.pdf&#34;&gt;Download Full CV (PDF)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;current-position&#34;&gt;Current Position&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Research Associate&lt;/strong&gt;&lt;br&gt;&#xA;Department of Theoretical Physics&lt;br&gt;&#xA;Tata Institute of Fundamental Research (TIFR), India&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;previous-positions&#34;&gt;Previous Positions&lt;/h1&gt;&#xA;&lt;h3 id=&#34;research-assistant&#34;&gt;Research Assistant&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;University of Toronto (based at CERN)&lt;/strong&gt;&lt;br&gt;&#xA;&lt;strong&gt;ProtoDUNE Collaboration&lt;/strong&gt;&lt;br&gt;&#xA;&lt;strong&gt;Advisor:&lt;/strong&gt; Nikolina Ilic&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;June 2024 – August 2025&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h3 id=&#34;postdoctoral-fellow&#34;&gt;Postdoctoral Fellow&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Instituto de Física Corpuscular (IFIC), Spain&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Experimental Neutrino Physics&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Advisor:&lt;/strong&gt; Juan José Hernández Rey&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;July 2022 – December 2023&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h3 id=&#34;postdoctoral-fellow-1&#34;&gt;Postdoctoral Fellow&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Centre for Astro-Particle Physics&lt;/strong&gt;&lt;br&gt;&#xA;Centre of Astro-Particle Physics (CAPP), Department of Physics, University of Johannesburg, South Africa&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Projects</title>
+				<link>http://localhost:1313/projects/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/</guid>
+				<description>&lt;p&gt;My work spans theoretical physics, quantum computing, theatre, and visual culture. While these fields may appear distinct, they are connected by a common interest in structure, interaction, and the emergence of meaning. The projects below reflect this interdisciplinary approach.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;durasgodard-dialogues&#34;&gt;Duras/Godard Dialogues&lt;/h2&gt;&#xA;&lt;p&gt;An ongoing research and writing project exploring the relationship between text and image through the works of Marguerite Duras and Jean-Luc Godard.&lt;/p&gt;&#xA;&lt;p&gt;The project investigates how voice, writing, sound, and image coexist without illustrating one another, proposing an antagonistic and productive relationship between cinematic and literary forms. Alongside the book manuscript, the project has also developed into workshops and a proposed interdisciplinary course for art schools.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Research</title>
+				<link>http://localhost:1313/research/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/research/</guid>
+				<description>&lt;h2 id=&#34;research-interests&#34;&gt;Research Interests&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Neutrino oscillation phenomenology&lt;/li&gt;&#xA;&lt;li&gt;Quantum computing for many-body systems&lt;/li&gt;&#xA;&lt;li&gt;Open quantum systems&lt;/li&gt;&#xA;&lt;li&gt;Beyond the Standard Model physics&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;current-projects&#34;&gt;Current Projects&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Collective neutrino oscillations with quantum algorithms&lt;/li&gt;&#xA;&lt;li&gt;Spontaneous symmetry breaking on quantum computers&lt;/li&gt;&#xA;&lt;li&gt;Open quantum system approaches to neutrino physics&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;publications&#34;&gt;Publications&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://inspirehep.net/authors/1272290?ui-citation-summary=true&amp;amp;ui-exclude-self-citations=true&#34;&gt;https://inspirehep.net/authors/1272290?ui-citation-summary=true&amp;amp;ui-exclude-self-citations=true&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Teaching &amp; Workshops</title>
+				<link>http://localhost:1313/workshops/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/workshops/</guid>
+				<description>&lt;p&gt;I enjoy creating spaces where participants can think, experiment, and collaborate across disciplines. My workshops combine elements of theatre, performance, discussion, and embodied practice.&lt;/p&gt;&#xA;&lt;h2 id=&#34;cern-dramatic-arts-club&#34;&gt;CERN Dramatic Arts Club&lt;/h2&gt;&#xA;&lt;p&gt;Since joining CERN, I have designed and facilitated theatre workshops for members of the CERN Dramatic Arts Club.&lt;/p&gt;&#xA;&lt;p&gt;The workshops brought together physicists, engineers, students, and artists from many countries to explore theatre as a collaborative practice.&lt;/p&gt;&#xA;&lt;h3 id=&#34;gallery&#34;&gt;Gallery&lt;/h3&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/workshops/CERN-workshop-1.jpeg&#34; alt=&#34;Workshop 1&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/workshops/CERN-workshop-2.jpeg&#34; alt=&#34;Workshop 2&#34;&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Theatre</title>
+				<link>http://localhost:1313/theatre/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/theatre/</guid>
+				<description>&lt;p&gt;Alongside my work as a theoretical physicist, I have maintained an active engagement with theatre as a performer, facilitator, and educator. For me, theatre is not separate from scientific research—it is another way of investigating structure, attention, communication, and collective experience.&lt;/p&gt;&#xA;&lt;p&gt;My practice draws from diverse traditions, including physical theatre, improvisation, Augusto Boal&amp;rsquo;s &lt;em&gt;Theatre of the Oppressed&lt;/em&gt;, Stanislavski&amp;rsquo;s work on presence and action, and the &lt;em&gt;Natyashastra&lt;/em&gt;. These influences shape my understanding of performance as both an artistic practice and a method of inquiry.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>
