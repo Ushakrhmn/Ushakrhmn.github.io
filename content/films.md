@@ -19,31 +19,34 @@ The film observes my parents within the rhythms of their everyday lives, attendi
 An ongoing work in progress, the project began filming in Geneva in 2025. It will continue to develop gradually, extending across different places and moments as life unfolds. Rather than following a predetermined narrative, the film grows through encounters with changing surroundings, everyday gestures, exploration of different soundscapes and the Super 8 medium, and the passage of time.
 
 
-![Film still 1](/images/films/film-images/Between-Memory-Place/film-still-01.png)
+<div class="film-gallery">
 
-![Film still 2](/images/films/film-images/Between-Memory-Place/film-still-02.png)
+<img src="/images/films/film-images/Between-Memory-Place/film-still-01.png" alt="Between A Memory And A Place — Film still 1">
 
-![Film still 3](/images/films/film-images/Between-Memory-Place/film-still-03.png)
+<img src="/images/films/film-images/Between-Memory-Place/film-still-02.png" alt="Between A Memory And A Place — Film still 2">
 
-![Film still 4](/images/films/film-images/Between-Memory-Place/film-still-04.png)
+<img src="/images/films/film-images/Between-Memory-Place/film-still-03.png" alt="Between A Memory And A Place — Film still 3">
 
-![Film still 5](/images/films/film-images/Between-Memory-Place/film-still-05.png)
+<img src="/images/films/film-images/Between-Memory-Place/film-still-04.png" alt="Between A Memory And A Place — Film still 4">
 
-![Film still 6](/images/films/film-images/Between-Memory-Place/film-still-06.png)
+<img src="/images/films/film-images/Between-Memory-Place/film-still-05.png" alt="Between A Memory And A Place — Film still 5">
 
+<img src="/images/films/film-images/Between-Memory-Place/film-still-06.png" alt="Between A Memory And A Place — Film still 6">
+
+</div>
 ### Festival Screening
 
 Official Selection — 8mm Film Festival
 
 The film was selected and screened at the 8mm Film Festival, Mumbai.
 
-![Festival photograph 1](/images/films/festival-images/8mm/8mm-01.jpeg)
+![Festival photograph 1](/images/films/festival-images/8mm/8mm-01.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 1")
 
-![Festival photograph 2](/images/films/festival-images/8mm/8mm-02.jpeg)
+![Festival photograph 2](/images/films/festival-images/8mm/8mm-02.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 2")
 
-![Festival photograph 3](/images/films/festival-images/8mm/8mm-03.jpeg)
+![Festival photograph 3](/images/films/festival-images/8mm/8mm-03.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 3")
 
-![Festival photograph 4](/images/films/festival-images/8mm/8mm-04.jpeg)
+![Festival photograph 4](/images/films/festival-images/8mm/8mm-04.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 4")
 --
 
 
