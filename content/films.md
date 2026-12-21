@@ -3,7 +3,7 @@
 title: "Films"
 ---
 
-# Films
+# Film Projects
 
 An ongoing exploration of cinema, analogue image-making,
 the possibilities of images as a medium of expression, and its dialectical relation with texts and sound.
