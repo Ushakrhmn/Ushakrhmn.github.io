@@ -19,6 +19,22 @@ The project investigates how voice, writing, sound, and image coexist without il
 **Keywords:** Cinema · Literature · Philosophy · Visual Culture · Theatre
 
 ---
+## Super 8 Films
+
+An exploration of analogue filmmaking through the Super 8 format,
+capturing fragments of everyday life, landscapes, and fleeting moments
+on motion-picture film. The project approaches filmmaking as a personal
+and experimental practice, exploring the materiality of film, visual
+memory, and the distinctive aesthetics of analogue images.
+
+The first film from this project, titled "Between A Place And A Memory", was officially selected and screened
+at the 8mm Film Festival, in Mumbai. This is a work in progress and will evolve over time through new films, sounds, experiments,
+and encounters with the Super 8 medium.
+
+
+
+---
+
 
 ## Quantum Simulation of Collective Neutrino Oscillations
 
