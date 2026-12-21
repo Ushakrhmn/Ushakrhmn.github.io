@@ -39,17 +39,18 @@ An ongoing work in progress, the project began filming in Geneva in 2025. It wil
 Official Selection — 8mm Film Festival
 
 The film was selected and screened at the 8mm Film Festival, Mumbai.
-
 <div class="film-gallery">
 
-![Festival photograph 1](/images/films/festival-images/8mm/8mm-01.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 1")
+<img src="/images/films/festival-images/8mm/8mm-01.jpeg" alt="8mm Film Festival, Mumbai — Festival photograph 1">
 
-![Festival photograph 2](/images/films/festival-images/8mm/8mm-02.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 2")
+<img src="/images/films/festival-images/8mm/8mm-02.jpeg" alt="8mm Film Festival, Mumbai — Festival photograph 2">
 
-![Festival photograph 3](/images/films/festival-images/8mm/8mm-03.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 3")
+<img src="/images/films/festival-images/8mm/8mm-03.jpeg" alt="8mm Film Festival, Mumbai — Festival photograph 3">
 
-![Festival photograph 4](/images/films/festival-images/8mm/8mm-04.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 4")
+<img src="/images/films/festival-images/8mm/8mm-04.jpeg" alt="8mm Film Festival, Mumbai — Festival photograph 4">
+
 </div>
+
 --
 
 
