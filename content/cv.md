@@ -127,7 +127,8 @@ Indian Institute of Technology Bombay
 
 - Theatre
 - Theatre workshops and facilitation
-
+- Super 8 film-making
+- Analog photography
 ---
 
 
