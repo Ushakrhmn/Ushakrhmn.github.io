@@ -2,3 +2,5 @@ baseURL = "https://ushakrhmn.github.io/"
 languageCode = "en-us"
 title = "Ushak Rahaman"
 relativeURLs = false
+[markup.goldmark.renderer]
+  unsafe = true
