@@ -40,6 +40,8 @@ Official Selection — 8mm Film Festival
 
 The film was selected and screened at the 8mm Film Festival, Mumbai.
 
+<div class="film-gallery">
+
 ![Festival photograph 1](/images/films/festival-images/8mm/8mm-01.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 1")
 
 ![Festival photograph 2](/images/films/festival-images/8mm/8mm-02.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 2")
@@ -47,6 +49,7 @@ The film was selected and screened at the 8mm Film Festival, Mumbai.
 ![Festival photograph 3](/images/films/festival-images/8mm/8mm-03.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 3")
 
 ![Festival photograph 4](/images/films/festival-images/8mm/8mm-04.jpeg alt="8mm Film Festival, Mumbai — Festival photograph 4")
+</div>
 --
 
 
