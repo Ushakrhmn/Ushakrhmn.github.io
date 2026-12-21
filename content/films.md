@@ -19,11 +19,11 @@ The film observes my parents within the rhythms of their everyday lives, attendi
 An ongoing work in progress, the project began filming in Geneva in 2025. It will continue to develop gradually, extending across different places and moments as life unfolds. Rather than following a predetermined narrative, the film grows through encounters with changing surroundings, everyday gestures, exploration of different soundscapes and the Super 8 medium, and the passage of time.
 
 
-![Film still 1](images/films/film-images/Between-Memory-Place/film-still-01.png)
+![Film still 1](/images/films/film-images/Between-Memory-Place/film-still-01.png)
 
-![Film still 2](images/films/film-images/Between-Memory-Place/film-still-02.png)
+![Film still 2](/images/films/film-images/Between-Memory-Place/film-still-02.png)
 
-![Film still 3](images/films/film-images/Between-Memory-Place/film-still-03.png)
+![Film still 3](/images/films/film-images/Between-Memory-Place/film-still-03.png)
 
 ![Film still 4](/images/films/film-images/Between-Memory-Place/film-still-04.png)
 
